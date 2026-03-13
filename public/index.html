@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wuthering Waves Chat Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>🤖 Rover's Terminal</h1>
+            <p>Wuthering Waves Chat Assistant</p>
+            <p class="status">✓ Online</p>
+        </header>
+        
+        <div id="chat-box" class="chat-box">
+            <div class="message bot">
+                <strong>Terminal:</strong> Selamat datang, Rover! Saya siap membantu Anda dengan informasi karakter, build, strategi boss, dan lainnya. Ada yang bisa saya bantu?
+            </div>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+            <div class="input-group">
+                <input type="text" id="user-input" placeholder="Tanya tentang Wuthering Waves..." autocomplete="off" required />
+                <button type="submit">Kirim</button>
+            </div>
+        </form>
+        
+        <footer class="chat-footer">
+            <p>Tips: Tanyakan tentang build karakter, strategi boss, atau team composition!</p>
+        </footer>
+    </div>
+
+    <div id="loading" class="loading" style="display: none;">
+        <div class="spinner"></div>
+        <p>Mengambil respons...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
